@@ -1,5 +1,5 @@
 | Folder | Description |
-| :--: | :---: |
+| :--: |:---:|
 |`Display.Driver`|core driver files|
 |`Display.NView`|3d file viewer|
 |`Display.Optimus`|basic optimus logic?|
