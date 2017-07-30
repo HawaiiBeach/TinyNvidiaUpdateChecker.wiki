@@ -5,8 +5,8 @@
 * `GFExperience` Geforce Experience
 * `GFExperience.NvStreamSrv` streaming service
 * `HDAudio` audio via DP or HDMI
-* `MSVCRT` MS Viual C++ 2013 Redi
-* `nodejs` local server, so that services can talk to eachother
+* `MSVCRT` MS Visual C++ 2013 Redi
+* `nodejs` local server, so that NV services can talk to eachother
 * `NV3DVision`
 * `NV3DVisionUSB.Driver` USB drivers
 * `NvBackend`
@@ -19,3 +19,10 @@
 * `ShadowPlay` records your screen using NVFBC, NVENC and NVIFR - but requires GfExperience :/
 * `ShieldWirelessController` drivers for the SHIELD wireless controller trackpad
 * `Update.Core`
+
+| Folder        | Description   |
+| ------------- | -------------:|
+|`Display.Driver`| core driver files |
+|`Display.NView`| 3d file viewer|
+|zebra stripes|basic optimus logic?|
+|zebra stripes|basic optimus logic?|
