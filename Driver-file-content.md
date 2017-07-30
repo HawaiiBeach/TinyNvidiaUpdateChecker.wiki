@@ -21,7 +21,7 @@
 * `Update.Core`
 
 | Folder        | Description   |
-| ------------- | -------------:|
+| :------------ | -------------:|
 |`Display.Driver`| core driver files |
 |`Display.NView`| 3d file viewer|
 |zebra stripes|basic optimus logic?|
