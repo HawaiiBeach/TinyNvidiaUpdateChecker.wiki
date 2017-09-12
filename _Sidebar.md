@@ -4,6 +4,7 @@
 - [Supported Graphics Cards](Supported-Graphics-Cards)
 
 ## Tutorial
+- [Fully utilize the minimal installer feature](Fully-utilize-the-minimal-installer-feature)
 - [Quiet runs on user login](Quiet-runs-on-user-login)
 
 ## Research
