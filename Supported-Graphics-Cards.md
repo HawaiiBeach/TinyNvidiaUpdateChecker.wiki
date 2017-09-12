@@ -1,3 +1,5 @@
+If your GPU isn't in this list, it's probably because NVIDIA have dropped support for it.
+
 Desktop:
 ```
 GeForce 10 Series:
