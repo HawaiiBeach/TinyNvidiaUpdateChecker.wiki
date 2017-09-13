@@ -1,5 +1,5 @@
 | Argument   | Explanation |
-| ---------- |:-----------:|
+| ---------- | ----------- |
 | --quiet | runs the application quietly in the background, and will only notify the user if a update is available |
 | --erase-config | erase local configuration file |
 | --debug | turn debugging on, will output more information that can be used for debugging |
