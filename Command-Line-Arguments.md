@@ -5,5 +5,5 @@
 | --debug | turn debugging on, will output more information that can be used for debugging |
 | --force-dl | force prompt to download drivers, even if the user is up-to-date - should only be used for debugging |
 | --version | outputs the current application version |
-| --confirm-dl | will automaticly download and install the driver quietly without any user interaction at all. should be used with `--quiet` for the optimal solution
+| --confirm-dl | will automatically download and install the driver quietly without any user interaction at all. should be used with `--quiet` for the optimal solution
 | --help | view the help message |
