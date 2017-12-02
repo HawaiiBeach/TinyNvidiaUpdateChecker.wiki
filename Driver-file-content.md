@@ -1,6 +1,6 @@
 | Folder | Description |
 | :--: | :---: |
-|`Display.Driver`|accual drivers|
+|`Display.Driver`|GPU drivers|
 |`Display.NView`|[nView](https://www.nvidia.com/en-us/design-visualization/solutions/nview-display/) (discontinued?)|
 |`Display.Optimus`|[Optimus](https://en.wikipedia.org/wiki/Nvidia_Optimus)|
 |`Display.Update`|update notifier (??)|
@@ -10,10 +10,10 @@
 |`MSVCRT`|MS Visual C++ 2013 Redi|
 |`nodejs`|local server?|
 |`NV3DVision`||
-|`NV3DVisionUSB.Driver`|USB drivers|
+|`NV3DVisionUSB.Driver`|USB drivers for 3d vision glasses|
 |`NvBackend`||
 |`NvCamera`|[NVIDIA Ansel](https://www.geforce.com/hardware/technology/ansel)|
-|`NvContainer`|the reason this application was born|
+|`NvContainer`||
 |`NVI2`|installer code|
 |`NvTelemetry`|telemetry!|
 |`NvVAD`|Virtual Audio driver|
