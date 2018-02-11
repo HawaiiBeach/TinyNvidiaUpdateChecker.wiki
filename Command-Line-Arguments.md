@@ -7,4 +7,5 @@
 | --version | outputs the current application version |
 | --confirm-dl | will automatically download and install the driver quietly without any user interaction at all. should be used with `--quiet` for the optimal solution |
 | --config-here | use the working directory as path to the config file |
+| --ignore-missing-gpu | ignore the fact that no compatible gpu were found |
 | --help | view the help message |
