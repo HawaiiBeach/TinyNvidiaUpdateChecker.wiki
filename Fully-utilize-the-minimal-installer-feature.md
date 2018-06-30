@@ -6,7 +6,7 @@ NVIDIA drivers come with telemetry, but I've done it possible so that you can re
 
 **Note:** if you don't have the minimal install feature enabled yet, you must go to `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker`,<br> open `app.config` with a text editor and set the value of `Minimal install` to `true`
 ## 2. Fully uninstall current drivers
-1. Download [Display Driver Uninstaller](http://www.wagnardsoft.com/DDU/download/DDU%20v17.0.7.5.exe)
+1. Download [Display Driver Uninstaller](http://www.wagnardsoft.com/DDU/download/DDU%20v17.0.8.7.exe) (v17.0.8.7)
 2. Extract the software
 3. Run it, and ignore the warning message
 4. Select `NVIDIA` to the right, if needed
