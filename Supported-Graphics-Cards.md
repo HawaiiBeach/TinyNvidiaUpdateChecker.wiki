@@ -1,4 +1,4 @@
-If your GPU isn't in this list, it's probably because NVIDIA have dropped support for it.
+If your GPU isn't in this list then NVIDIA have dropped support for it, which also means that you cannot use this application.
 
 Desktop:
 ```
