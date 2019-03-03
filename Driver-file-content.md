@@ -18,6 +18,7 @@
 |`NvTelemetry`|telemetry!|
 |`NvVAD`|Virtual Audio driver|
 |`PhysX`|[PhysX](https://en.wikipedia.org/wiki/PhysX)|
+|`PPC`||
 |`ShadowPlay`|GfExperience module|
 |`ShieldWirelessController`|drivers for the SHIELD wireless controller trackpad|
 |`Update.Core`||
