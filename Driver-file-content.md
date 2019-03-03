@@ -11,6 +11,7 @@
 |`nodejs`|local server?|
 |`NV3DVision`||
 |`NV3DVisionUSB.Driver`|USB drivers for 3d vision glasses|
+|`NvAbHub`||
 |`NvBackend`||
 |`NvCamera`|[NVIDIA Ansel](https://www.geforce.com/hardware/technology/ansel)|
 |`NvContainer`||
