@@ -1,4 +1,4 @@
-If your GPU isn't in this list then NVIDIA have dropped support for it, which also means that you cannot use this application.
+If your GPU isn't in this list then NVIDIA have dropped support for it, which also means that you cannot use this application. I don't update this page regularly so if you have a modern card that isn't listed there's the possibility that I haven't added it to this list!
 
 Desktop:
 ```
