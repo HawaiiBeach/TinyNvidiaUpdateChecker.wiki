@@ -1,4 +1,4 @@
-You may customize the application using the config file located at `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker` and modify `app.config`
+You may customize the application using the config file located at `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config`
 
 | Option | Restrictions | Effect |
 | ------ | ------------ | ------ |
