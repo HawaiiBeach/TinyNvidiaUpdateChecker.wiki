@@ -13,7 +13,7 @@ NVIDIA drivers come with telemetry, but I've done it possible so that you can re
 
 ## 2. Fully uninstall current drivers
 ![DDU preview](https://i.imgur.com/PbBuvo6.png)
-1. Download [Display Driver Uninstaller](https://www.wagnardsoft.com/DDU/download/DDU%20v18.0.3.5.exe) (v18.0.3.5)
+1. Download [Display Driver Uninstaller](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
 2. Extract the software
 3. Run it, and ignore the warning message
 4. Select `NVIDIA` to the right, if needed
