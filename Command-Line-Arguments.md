@@ -1,3 +1,5 @@
+Command Line Arguments can be used to alter the behaviour of TNUC.
+
 | Argument   | Explanation |
 | ---------- | ----------- |
 | `--quiet` | runs the application quietly in the background, and will only notify the user if a update is available |
