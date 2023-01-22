@@ -6,8 +6,7 @@ NVIDIA drivers come with telemetry, but I've done it possible so that you can re
 1. Use TinyNvidiaUpdateChecker to download the latest driver, if you already run the latest you must run the application with the `--force-dl` argument which will force a prompt telling you that you're outdated.
 
 **Note:** if you don't have the minimal install feature enabled yet, you must do the following first:
-1. Navigate to `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker`
-2. Open `app.config` with your text editor of choice
+1. Open `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config` with your text editor of choice
 3. Set the value of `Minimal install` to `true`
 4. Save your changes
 
