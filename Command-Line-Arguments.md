@@ -1,4 +1,4 @@
-Command Line Arguments can be used to alter the behaviour of TNUC.
+Command line arguments can be used to alter the behaviour of TNUC.
 
 | Argument   | Explanation |
 | ---------- | ----------- |
