@@ -1,5 +1,7 @@
 You may customize TNUC using the configuration file located at `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config`
 
+In this directory you also have the cached GPU data and OS data files.
+
 The location can be overriden, see the list of arguments on how to.
 
 | Option | Allowed Values | Effect |
