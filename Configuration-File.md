@@ -1,14 +1,20 @@
-You may customize TNUC using the configuration file located at `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config`
+Configuration directory: `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker`
 
-In this directory you also have the cached GPU data and OS data files.
+Cached GPU data and OS data files are cached here.
 
-The location can be overriden, see the list of arguments on how to.
+The configuration directory path can be overridden with the following arguments: `--config-override=<path>` or `--config-here`
+
+## app.config
 
 | Option | Allowed Values | Effect |
 | ------ | ------------ | ------ |
 | Check for Updates | `false`, `true` | enable or disable searching for client updates |
 | Minimal install | `false`, `true` | enable or disable for the minimal installer |
 | Download location | Numeric Country Code | prefix download location for the GPU driver |
-| Driver type | `grd` or `sd` | choose between Game Ready Driver (GRD) and Studio Driver (SD). Not all GPUs have SD drivers |
+| Driver type | `grd` or `sd` | The driver release type. Either Game Ready Driver (GRD) or Studio Driver (SD). Not all GPUs have SD drivers |
 | Custom 7-ZIP Libary Path | `Absolute path` | Custom 7-ZIP library path |
 | Custom WinRAR Libary Path | `Absolute path` | Custom WinRAR library path |
+
+## Cached data
+
+These files are required to look up GPU ID for the NVIDIA API. They are cached for 60 days.
