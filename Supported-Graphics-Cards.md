@@ -1,1 +1,1 @@
-Most GPUs by NVIDIA are supported. In previous versions of TNUC this was not the case.
+TNUC supports GeForce graphics cards
