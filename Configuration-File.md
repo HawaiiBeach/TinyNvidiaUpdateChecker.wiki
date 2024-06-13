@@ -17,4 +17,4 @@ The configuration directory path can be overridden with the following arguments:
 
 ## Cached data
 
-These files are required to look up GPU ID for the NVIDIA API. They are cached for 60 days.
+These files are required to look up GPU Id, and OS Id for the NVIDIA API. They are cached for 60 days.
