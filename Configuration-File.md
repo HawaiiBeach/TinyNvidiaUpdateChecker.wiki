@@ -10,6 +10,7 @@ The configuration directory path can be overridden with the following arguments:
 | ------ | ------------ | ------ |
 | Check for Updates | `false`, `true` | enable or disable searching for client updates |
 | Minimal install | `false`, `true` | enable or disable for the minimal installer |
+| Minimal install components | list of components separated by `,` | List of the components to extract |
 | Download location | Numeric Country Code | prefix download location for the GPU driver |
 | Driver type | `grd` or `sd` | The driver release type. Either Game Ready Driver (GRD) or Studio Driver (SD). Not all GPUs have SD drivers |
 | Custom 7-ZIP Libary Path | `Absolute path` | Custom 7-ZIP library path |
