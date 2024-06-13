@@ -1,9 +1,9 @@
-You've heared about it, but unsure about what it'll do? This tutorial will help you understand how it works, and how to correctly utlize it!
+You've heard about it, but unsure about what it'll do? This tutorial will help you understand how it works, and how to correctly utilize it!
 
-NVIDIA drivers come with telemetry, but I've done it possible so that you can remove it from the installer, which requries WinRAR or 7-Zip in order to extract the self-extracting archive, which if used will only extract the core GPU drivers. (no Physics, HD Audio, Geforce Experience, 3D drivers, etc).
+NVIDIA drivers come with telemetry and bloatware, but I've made it possible so that you can remove it from the installer, which requires WinRAR or 7-Zip in order to extract the self-extracting archive, which if used will only extract the core GPU drivers. (no Physics, HD Audio, Geforce Experience, 3D drivers, etc).
 
-## 1. Download the drivers and make the minimal installer
-1. Use TinyNvidiaUpdateChecker to download the latest driver, if you already run the latest you must run the application with the `--force-dl` argument which will force a prompt telling you that you're outdated.
+## 1. Download, perform a minimal extract and save the drivers (without installing)
+1. Use TNUC to download the latest driver, but do not install it. Choose "Download Only" when prompted. If TNUC says you don't need to update, run it again with the `--force-dl` argument, which will force the update.
 
 **Note:** if you don't have the minimal install feature enabled yet, you must do the following first:
 1. Open `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config` with your text editor of choice
@@ -21,4 +21,4 @@ NVIDIA drivers come with telemetry, but I've done it possible so that you can re
 ## 3. Install new drivers
 1. Go to the folder where you saved the graphics drivers, and run `setup.exe` (do NOT run the long-named driver file!)
 
-Now you should be clean from any 'bloatware' and bullshit that comes with the graphics drivers come with these days. If you're using a laptop then you should not use this feature as it doesn't install Optimus (which switches from the IGP to the GPU when running games)
+Now you should be clean from any 'bloatware' and bullshit that comes with the graphics drivers come with these days.
