@@ -13,14 +13,15 @@ What I recommend if you've previously installed drivers using GFE or by manually
 4. Save your changes
 
 ## 2. Fully uninstall current drivers
-![DDU preview](https://i.imgur.com/PbBuvo6.png)
+![DDU preview](https://github.com/ElPumpo/TinyNvidiaUpdateChecker/assets/12564301/13e7ec3d-a788-444d-a84d-c34cc2ef3b8e)
+
 
 Please read the DDU instructions on their forum, too.
 
 1. Download [Display Driver Uninstaller](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
 2. Extract the software
 3. Run it, ignore the warning message
-4. Choose `NVIDIA` to the right, if needed
+4. Choose `NVIDIA` as `Graphic Driver`, if needed
 5. Choose `Clean and do NOT restart`
 
 ## 3. Install new drivers
