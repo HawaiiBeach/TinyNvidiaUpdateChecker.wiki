@@ -18,13 +18,12 @@ What I recommend if you've previously installed drivers using GFE or by manually
 Please read the DDU instructions on their forum, too.
 
 1. Download [Display Driver Uninstaller](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
-2. Disable internet connection
-3. Extract the software
-4. Run it, and ignore the warning message
-5. Select `NVIDIA` to the right, if needed
-6. Press on the button that says `Clean and do NOT restart`
+2. Extract the software
+3. Run it, ignore the warning message
+4. Choose `NVIDIA` to the right, if needed
+5. Choose `Clean and do NOT restart`
 
 ## 3. Install new drivers
 1. Go to the folder where you saved the graphics drivers, and run `setup.exe` (do NOT run the long-named driver file!)
 
-Now you should be clean from any 'bloatware' and bullshit that comes with the graphics drivers come with these days.
+It's done. You don't have to run DDU for each update using TNUC and minimal install.
