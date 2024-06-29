@@ -5,6 +5,7 @@ So you want to check for new drivers every day? This tutorial will guide you on 
 3. Download TNUC and save it somewhere
 4. Make a shortcut of the exe and save it in the startup folder (right-click on it and choose shortcut)
 5. Open the properties for the shortcut and add the `--quiet` argument
+6. Choose running in minimized mode
 
 Now TNUC will only notify you when an update is available
 
