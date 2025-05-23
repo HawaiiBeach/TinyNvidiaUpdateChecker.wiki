@@ -13,8 +13,8 @@ The configuration directory path can be overridden with the following arguments:
 | Minimal install components | list of components separated by `,` | List of the components to extract |
 | Download location | Numeric Country Code | prefix download location for the GPU driver |
 | Driver type | `grd` or `sd` | The driver release type. Either Game Ready Driver (GRD) or Studio Driver (SD). Not all GPUs have SD drivers |
-| Custom 7-ZIP Libary Path | `Absolute path` | Custom 7-ZIP library path |
-| Custom WinRAR Libary Path | `Absolute path` | Custom WinRAR library path |
+| Custom 7-ZIP Library Path | `Absolute path` | Custom 7-ZIP library path |
+| Custom WinRAR Library Path | `Absolute path` | Custom WinRAR library path |
 
 ## Cached data
 
