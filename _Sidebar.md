@@ -1,3 +1,5 @@
+- [Join the community Discord](https://discord.gg/CSckkRu9Y5)
+
 # Home
 - [Command Line Arguments](Command-Line-Arguments)
 - [Configuration File](Configuration-File)
