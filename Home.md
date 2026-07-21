@@ -1,3 +1,6 @@
+- [Join the community discord](https://discord.gg/CSckkRu9Y5)
+
+## General
 - [Command Line Arguments](Command-Line-Arguments)
 - [Configuration File](Configuration-File)
 - [Supported Graphics Cards](Supported-Graphics-Cards)
