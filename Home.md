@@ -1,4 +1,4 @@
-- [Join the community discord](https://discord.gg/CSckkRu9Y5)
+- [Join the community Discord](https://discord.gg/CSckkRu9Y5)
 
 ## General
 - [Command Line Arguments](Command-Line-Arguments)
