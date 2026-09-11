@@ -9,10 +9,8 @@ What I recommend if you've previously installed drivers using GFE or by manually
 ## 1. Download, perform a minimal extract and save the drivers using TNUC (without installing)
 1. Use TNUC to download the latest driver, but do not install it. Choose "Download Only" when prompted. If TNUC says you don't need to update, run it again with the `--force-dl` argument using a terminal (such as CMD), which will force the update.
 
-**Note:** if you don't have the minimal install feature enabled yet, you must do the following first:
-1. Open `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker\app.config` with your text editor of choice
-3. Set the value of `Minimal install` to `true`
-4. Save your changes
+**Note:** if you don't have the minimal install feature enabled yet, enable it in the settings-menu.
+You can access the settings menu by pressing on the gear-button at the top right of update prompts.
 
 ## 2. Fully uninstall current drivers
 ![DDU preview](https://github.com/ElPumpo/TinyNvidiaUpdateChecker/assets/12564301/13e7ec3d-a788-444d-a84d-c34cc2ef3b8e)
