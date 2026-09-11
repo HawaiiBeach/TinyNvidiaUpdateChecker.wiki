@@ -15,16 +15,15 @@ You can access the settings menu by pressing on the gear-button at the top right
 ## 2. Fully uninstall current drivers
 ![DDU preview](https://github.com/ElPumpo/TinyNvidiaUpdateChecker/assets/12564301/13e7ec3d-a788-444d-a84d-c34cc2ef3b8e)
 
+Display Driver Uninstaller (DDU) is a popular tool used to perform a deep clean of all existing GPU drivers.
 
-Please read the DDU instructions on their forum, too.
-
-1. Download [Display Driver Uninstaller](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
+1. Download [DDU here](https://www.guru3d.com/files-details/display-driver-uninstaller-download.html)
 2. Extract the software
-3. Run it, ignore the warning message
-4. Choose `NVIDIA` as `Graphic Driver`, if needed
+3. Run it, and close the warning message. I know it sounds scary, but it shouldn't cause a black screen. (Even if it does, you can just restart your PC and it will install default drivers)
+4. Choose `NVIDIA` as `Graphic Driver`
 5. Choose `Clean and do NOT restart`
 
 ## 3. Install new drivers
 1. Go to the folder where you saved the graphics drivers, and run `setup.exe` (do NOT run the long-named driver file!)
 
-It's done. You don't have to run DDU for each update using TNUC and minimal install.
+Done. You don't have to run DDU for each update using TNUC and minimal install.
