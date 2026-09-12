@@ -10,7 +10,7 @@ The configuration directory path can be overridden with the following arguments:
 | ------ | ------------ | ------ |
 | Check for Updates | `false`, `true` | enable or disable searching for client updates |
 | Minimal install | `false`, `true` | enable or disable the minimal installer feature. It debloats the driver by allowing you to choose which components to install |
-| Minimal install components | list of components separated by `,` | List of the components to extract |
+| Minimal install components | components separated by `,` | Default components to install, also acts as the "Last used" button |
 | Use Experimental Metadata | `false`, `true` | Use experimental GPU metadata repo? This resolves issues related with eGPUs, and failed GPU identifications |
 | Driver type | `grd` or `sd` | The driver release type. Either Game Ready Driver (GRD) or Studio Driver (SD). Not all GPUs have SD drivers |
 | Custom 7-ZIP Library Path | `Absolute path` | Custom 7-ZIP library path |
