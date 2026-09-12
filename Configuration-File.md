@@ -1,4 +1,4 @@
-Configuration directory: `%localappdata%\Hawaii_Beach\TinyNvidiaUpdateChecker`
+Configuration directory: `%localappdata%\TinyNvidiaUpdateChecker`
 
 Cached GPU data and OS data files are cached here.
 
