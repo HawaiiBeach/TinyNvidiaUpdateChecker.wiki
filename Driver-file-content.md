@@ -5,12 +5,12 @@ This is probably outdated information
 |`Display.Driver`|GPU drivers|
 |`Display.NView`|[nView](https://www.nvidia.com/en-us/design-visualization/solutions/nview-display/) (discontinued?)|
 |`Display.Optimus`|[Optimus](https://en.wikipedia.org/wiki/Nvidia_Optimus)|
-|`Display.Update`|update notifier (??)|
+|`Display.Update`||
 |`GFExperience`|Geforce Experience|
 |`GFExperience.NvStreamSrv`|streaming service|
 |`HDAudio`|audio via GPU|
 |`MSVCRT`|MS Visual C++ 2013 Redi|
-|`nodejs`|local server?|
+|`nodejs`||
 |`NV3DVision`||
 |`NV3DVisionUSB.Driver`|USB drivers for 3d vision glasses|
 |`NvAbHub`||
