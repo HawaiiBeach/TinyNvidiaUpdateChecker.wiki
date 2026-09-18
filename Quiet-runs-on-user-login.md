@@ -1,4 +1,15 @@
-So you want to check for new drivers every day? This tutorial will guide you on how to set it up.
+Want TNUC to check for new drivers every time you log in? This guide shows you how to set it up.
+
+## Current method
+
+1. Place TNUC in a folder where you will keep it
+2. Start TNUC and wait for **update available dialog** to be shown (if no update is available, you must run TNUC with the `--force-dl` argument)
+3. Open graphical configuration menu
+4. Check `Enable autorun`
+5. Read the message and click `Yes`
+6. Save changes
+
+## Old method (prior to v1.28.0)
 
 1. Open up Run
 2. Type `shell:startup`
