@@ -1,8 +1,8 @@
 ![Minimall install feature showcase](https://raw.githubusercontent.com/ElPumpo/TinyNvidiaUpdateChecker/refs/heads/master/TNUC_minimal_install.png)
 
-You've heard about it, but unsure about what it'll do? This tutorial will help you understand how it works, and how to correctly utilize it.
+NVIDIA drivers come with telemetry and bloatware.
 
-NVIDIA drivers come with telemetry and bloatware, but I've made it possible so that you can remove it from the installer, which requires a supported extract library (see README for compatibility list) in order to extract the self-extracting archive, which if used will only extract the core GPU drivers. (no Physics, HD Audio, Geforce Experience, 3D drivers, etc).
+I've made it possible so that you can remove it from the installer, which requires a supported extract library (see README for compatibility list) in order to extract the self-extracting archive, which if used will only extract the core GPU drivers. (no Physics, HD Audio, Geforce Experience, 3D drivers, etc).
 
 What I recommend if you've previously installed drivers using GFE or by manually going to NVIDIAs website, is that you perform a full driver wipe using a tool known as **DDU**. This will get rid of every driver and NVIDIA component. After the system is clean of drivers we install our cleaned driver.
 
