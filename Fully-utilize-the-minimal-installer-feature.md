@@ -38,7 +38,7 @@ Display Driver Uninstaller (DDU) is a popular tool used to perform a deep clean 
 
 Go to the folder on your desktop where you saved the graphics drivers, and run `setup.exe`
 
-**Important note:** Do NOT run the long-named driver file! That's the original driver file which will install all the bloatware and spyware)
+**Important note:** Do NOT run the long-named driver file! That's the original driver file which will install all the bloatware and spyware
 
 ## 4. Cleanup
 
